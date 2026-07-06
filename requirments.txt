@@ -1,0 +1,21 @@
+## Core
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+## LLM Provider
+langchain-groq
+
+## Notebook and Visualization
+jupyter
+ipykernel
+
+## Optional - Deployment
+langgraph-checkpoint-sqlite
+fastapi
+uvicorn
+
+## Monitor the Agent
+langsmith
